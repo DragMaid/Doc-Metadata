@@ -1,0 +1,211 @@
+{
+    "files": [
+        {
+            "fileName": "1-s2.0-S088523081300034X-main.pdf",
+            "fileSize": "364195",
+            "lastModified": "2026-06-23T00:43:03",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/1-s2.0-S088523081300034X-main.pdf",
+            "tags": [
+                "Foundation",
+                "Reading"
+            ]
+        },
+        {
+            "fileName": "1208.4324v1.pdf",
+            "fileSize": "330805",
+            "lastModified": "2026-06-23T00:34:53",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/1208.4324v1.pdf",
+            "tags": [
+                "Discarded"
+            ]
+        },
+        {
+            "fileName": "1712.03903v1.pdf",
+            "fileSize": "750861",
+            "lastModified": "2026-06-23T16:04:46",
+            "notes": [
+                {
+                    "author": "local",
+                    "body": "Legacy way of resolving the pedofile situation using a deep learning method, has method but still its performance is lacking compared to the 2 other ones",
+                    "createdAt": "2026-06-24T03:20:27Z"
+                }
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/1712.03903v1.pdf",
+            "tags": [
+                "Done",
+                "Selected"
+            ]
+        },
+        {
+            "fileName": "2308.14683v1.pdf",
+            "fileSize": "468988",
+            "lastModified": "2026-06-24T14:27:12",
+            "notes": [
+                {
+                    "author": "local",
+                    "body": "Using fine tuning approaches to handle the pedofile situation, but this seems to become overkill and the peformance is not even as good as the SVM solution",
+                    "createdAt": "2026-06-24T03:19:18Z"
+                }
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/2308.14683v1.pdf",
+            "tags": [
+                "Done",
+                "Selected"
+            ]
+        },
+        {
+            "fileName": "2511.06221v1.pdf",
+            "fileSize": "1287603",
+            "lastModified": "2026-06-22T14:50:54",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/2511.06221v1.pdf",
+            "tags": [
+                "Done",
+                "Potential"
+            ]
+        },
+        {
+            "fileName": "2606.16140v1.pdf",
+            "fileSize": "1169668",
+            "lastModified": "2026-06-22T14:51:03",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/2606.16140v1.pdf",
+            "tags": [
+                "Done",
+                "Potential"
+            ]
+        },
+        {
+            "fileName": "3579987.3586564.pdf",
+            "fileSize": "1598367",
+            "lastModified": "2026-06-23T14:33:26",
+            "notes": [
+                {
+                    "author": "local",
+                    "body": "I would like to add a more reasonable solution where a layer of reasoning, based on the stages of children abuse framework can be made to notify the parents about the risk level of the situation",
+                    "createdAt": "2026-06-24T03:23:51Z"
+                },
+                {
+                    "author": "local",
+                    "body": "Simple solution by using BERT embedding a ML classifier model like SVM",
+                    "createdAt": "2026-06-24T03:18:13Z"
+                }
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/3579987.3586564.pdf",
+            "tags": [
+                "Done",
+                "Selected"
+            ]
+        },
+        {
+            "fileName": "978-3-642-28537-0_11.pdf",
+            "fileSize": "51213",
+            "lastModified": "2026-06-22T11:03:59",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/978-3-642-28537-0_11.pdf",
+            "tags": [
+                "Discarded"
+            ]
+        },
+        {
+            "fileName": "applsci-15-07105.pdf",
+            "fileSize": "745976",
+            "lastModified": "2026-06-23T11:04:17",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/applsci-15-07105.pdf",
+            "tags": [
+                "Done",
+                "Golden"
+            ]
+        },
+        {
+            "fileName": "Documento_completo.pdf",
+            "fileSize": "1180905",
+            "lastModified": "2026-06-22T22:02:28",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/Documento_completo.pdf",
+            "tags": [
+                "Discarded"
+            ]
+        },
+        {
+            "fileName": "GB_PhD_Dissertation (9).pdf",
+            "fileSize": "3034728",
+            "lastModified": "2026-06-22T17:06:52",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/GB_PhD_Dissertation (9).pdf",
+            "tags": [
+                "Reading"
+            ]
+        },
+        {
+            "fileName": "no.ntnu_inspera_146715749_35330442.pdf",
+            "fileSize": "1314255",
+            "lastModified": "2026-06-23T11:09:00",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/no.ntnu_inspera_146715749_35330442.pdf",
+            "tags": [
+                "Foundation",
+                "Reading"
+            ]
+        },
+        {
+            "fileName": "pan_final.pdf",
+            "fileSize": "428401",
+            "lastModified": "2026-06-22T16:53:14",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/pan_final.pdf",
+            "tags": [
+                "Dataset",
+                "Done"
+            ]
+        },
+        {
+            "fileName": "potential_ConvFit.pdf",
+            "fileSize": "1945900",
+            "lastModified": "2026-06-22T14:50:58",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/potential_ConvFit.pdf",
+            "tags": [
+                "Done",
+                "Potential"
+            ]
+        },
+        {
+            "fileName": "potential_GIFT.pdf",
+            "fileSize": "1055286",
+            "lastModified": "2026-06-22T11:26:39",
+            "notes": [
+            ],
+            "path": "/home/jakekato/Documents/papers/pdfphile/potential_GIFT.pdf",
+            "tags": [
+                "Discarded"
+            ]
+        }
+    ],
+    "group": "Pedofile",
+    "syncedAt": "2026-06-24T06:50:36Z",
+    "tags": [
+        "Dataset",
+        "Discarded",
+        "Done",
+        "Foundation",
+        "Golden",
+        "Potential",
+        "Reading",
+        "Selected"
+    ]
+}
